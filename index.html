@@ -1,25 +1,355 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shockproof. Create desire through disruption</title>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shockproof. Create desire through disruption</title>
 
-<!-- antecipar conexões com o Google Fonts -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- ==========================================
+         01. RESOURCE HINTS
+         Antecipam a conexão com os servidores das fontes.
+    ========================================== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-<!-- fonte -->
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500&family=Cabin:wght@700&display=swap" rel="stylesheet">
+    <!-- ==========================================
+         02. TYPOGRAPHY
+         Carregamento das famílias Archivo e Cabin.
+    ========================================== -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500&family=Cabin:wght@700&display=swap"
+      rel="stylesheet"
+    />
 
-<!-- tweenwind -->
-<script src="https://cdn.jsdelivr.net/npm/tweenwind" defer></script>
+    <!-- ==========================================
+         03. ANIMATION ENGINE
+         Carrega Tweenwind para interpretar as classes de animação.
+    ========================================== -->
+    <script src="https://cdn.jsdelivr.net/npm/tweenwind" defer></script>
 
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
- 
+    <!-- ==========================================
+         04. STYLESHEET
+         Estilos e regras visuais da experiência.
+    ========================================== -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
 
+  <body>
+    <!-- ==========================================
+         05. HERO SECTION
+         Container principal e timeline de entrada da experiência.
+    ========================================== -->
+    <header
+      class="hero load:gs-timeline load:gs-duration-0.7 load:gs-ease-[0.44,0.01,0,1]"
+    >
+      <!-- ==========================================
+           06. NAVIGATION
+           Logo e links principais.
+      ========================================== -->
+      <nav class="nav gs-to-[autoAlpha:1] gs-duration-0.01 gs-at-[4.34]">
+        <a
+          href="#"
+          class="logo gs-to-[y:0] gs-duration-1 gs-ease-[0.53,0.02,0,0.99] gs-at-[4.34]"
+          >SHOCKPROOF</a
+        >
 
-</body>
+        <div
+          class="links gs-to-[y:0] gs-duration-1 gs-ease-[0.53,0.02,0,0.99] gs-at-[4.34]"
+        >
+          <a href="#" class="button">Work</a>
+          <a href="#" class="button">About</a>
+          <a href="#" class="button">News</a>
+        </div>
+      </nav>
+
+      <!-- ==========================================
+           07. BOTTOM LAYER
+           Composição inferior da experiência.
+      ========================================== -->
+      <div class="layer bottom">
+        <!-- ==========================================
+             08. NESTED GROW ANIMATION
+             Elementos .grow aninhados controlam a expansão
+             progressiva do elemento .frame.
+        ========================================== -->
+        <div
+          class="grow gs-target-[.frame] gs-to-[width:28vh,height:20.3vh] max-[479px]:gs-to-[width:28vw,height:20.3vw] gs-at-[0.75]"
+        >
+          <div
+            class="grow gs-target-[.frame] gs-to-[width:30.8vh,height:30.8vh] max-[479px]:gs-to-[width:30.8vw,height:30.8vw] gs-at-[1.45]"
+          >
+            <div
+              class="grow gs-target-[.frame] gs-to-[width:51.1vh,height:39.2vh] max-[479px]:gs-to-[width:51.1vw,height:63vw] gs-at-[2.15]"
+            >
+              <div
+                class="grow gs-target-[.frame] gs-to-[width:58.8vh,height:53.2vh] max-[479px]:gs-to-[width:58.8vw,height:84vw] gs-at-[2.85]"
+              >
+                <!-- ==========================================
+                     09. FRAME CONTAINER
+                     Área central que recebe as sequências visuais.
+                ========================================== -->
+                <div class="frame">
+                  <!-- ==========================================
+                       10. IMAGE REVEAL SEQUENCE
+                       Grupo de imagens reveladas sequencialmente.
+                       Cada .photo possui um instante próprio na timeline.
+                  ========================================== -->
+                  <div
+                    class="photos gs-from-[y:25vh] gs-duration-1.2 gs-at-[0.55]"
+                  >
+                    <div class="photo">
+                      <img
+                        class="gs-to-[clipPath:inset(0%_0px_0px_0px)] gs-duration-1 gs-at-[0.55]"
+                        src="https://assets.lummi.ai/assets/QmYyEnMwHSbFkmiJuCiszWnBHiAeq4c3LkysnwJhTj2WsT?fm=jpg&w=1100"
+                        alt=""
+                      />
+                    </div>
+
+                    <div class="photo gs-to-[opacity:1] gs-duration-0.01 gs-at-[1.55]">
+                      <img
+                        src="https://assets.lummi.ai/assets/QmaP5YsVUqgEstJ1F3aZmmqrKmrSHeKLnw6KHnotejATfR?fm=jpg&w=1100"
+                        alt=""
+                      />
+                    </div>
+
+                    <div class="photo gs-to-[opacity:1] gs-duration-0.01 gs-at-[1.8]">
+                      <img
+                        src="https://assets.lummi.ai/assets/QmWW1ifyBsXGmor3ahjnSuZ27NRWgFFJ9LgfweedcwhTrE?fm=jpg&w=1100"
+                        alt=""
+                      />
+                    </div>
+
+                    <div class="photo gs-to-[opacity:1] gs-duration-0.01 gs-at-[2.15]">
+                      <img
+                        src="https://assets.lummi.ai/assets/QmaAzHcGA5yRbH8y5fPqsdSuuAcjrFsRojuNKtsy1Y3qA9?fm=jpg&w=1100"
+                        alt=""
+                      />
+                    </div>
+
+                    <div class="photo gs-to-[opacity:1] gs-duration-0.01 gs-at-[2.325]">
+                      <img
+                        src="https://assets.lummi.ai/assets/QmeR1uQndqiZ8dvtSgbAC5brD1isMQ2GTC2xeVuBfmsyvK?fm=jpg&w=1100"
+                        alt=""
+                      />
+                    </div>
+
+                    <div class="photo gs-to-[opacity:1] gs-duration-0.01 gs-at-[2.5]">
+                      <img
+                        src="https://assets.lummi.ai/assets/QmVeM5Xs9s8vA47nNncS2f8wNJE1P2gTN4ySEJDU4Cb417?fm=jpg&w=1100"
+                        alt=""
+                      />
+                    </div>
+
+                    <div class="photo gs-to-[opacity:1] gs-duration-0.01 gs-at-[2.675]">
+                      <img
+                        src="https://assets.lummi.ai/assets/QmRWrXUJvjSBYGN1LW7onsBMovegsw69e7UKQV5ckBmRfY?fm=jpg&w=1100"
+                        alt=""
+                      />
+                    </div>
+
+                    <div class="photo gs-to-[opacity:1] gs-duration-0.01 gs-at-[2.85]">
+                      <img
+                        src="https://assets.lummi.ai/assets/QmUdkkqLHUgwzsiHZGBLu1Nzobc4Xam229C5a8GAWMWugg?fm=jpg&w=1100"
+                        alt=""
+                      />
+                    </div>
+
+                    <div class="photo gs-to-[opacity:1] gs-duration-0.01 gs-at-[2.99]">
+                      <img
+                        src="https://assets.lummi.ai/assets/QmWogeFxnBgTuEq5oSecSQHWcaAe2pKWAZT2YnaCMK2E84?fm=jpg&w=1100"
+                        alt=""
+                      />
+                    </div>
+
+                    <div class="photo gs-to-[opacity:1] gs-duration-0.01 gs-at-[3.13]">
+                      <img
+                        src="https://assets.lummi.ai/assets/QmRoxFeWkLpHXGh97QF5vtiqDkMizFBHLs2NqPzEdGeUWR?fm=jpg&w=1100"
+                        alt=""
+                      />
+                    </div>
+
+                    <div class="photo gs-to-[opacity:1] gs-duration-0.01 gs-at-[3.27]">
+                      <img
+                        src="https://assets.lummi.ai/assets/QmPTQCqyA1UVH7RSFVFZHNaTtrcufUHivfBqd47MZfigrw?fm=jpg&w=1100"
+                        alt=""
+                      />
+                    </div>
+
+                    <div class="photo gs-to-[opacity:1] gs-duration-0.01 gs-at-[3.41]">
+                      <img
+                        src="https://assets.lummi.ai/assets/QmUHccwzcT92YB6VTCzzPALYJM4qzVPmjBLk4KJ4XDSXxD?fm=jpg&w=1100"
+                        alt=""
+                      />
+                    </div>
+
+                    <div class="photo gs-to-[opacity:1] gs-duration-0.01 gs-at-[3.55]">
+                      <img
+                        src="https://assets.lummi.ai/assets/QmRArZ6QinpGc1So8jzo5ksYsJNpAW1QP9Fv8wko99gB33?fm=jpg&w=1100"
+                        alt=""
+                      />
+                    </div>
+
+                    <div class="photo gs-to-[opacity:1] gs-duration-0.01 gs-at-[3.66]">
+                      <img
+                        src="https://assets.lummi.ai/assets/QmeVv8fLuYrCuRgU4nGYqDCifZVmP4Z9U3c2dWD4YSGfYk?fm=jpg&w=1100"
+                        alt=""
+                      />
+                    </div>
+
+                    <div class="photo gs-to-[opacity:1] gs-duration-0.01 gs-at-[3.782]">
+                      <img
+                        src="https://assets.lummi.ai/assets/QmWqTA3mbEcQMBtj2r6HP1DvAjqMCDAdjKriRAb6wwqGoj?fm=jpg&w=1100"
+                        alt=""
+                      />
+                    </div>
+
+                    <div class="photo gs-to-[opacity:1] gs-duration-0.01 gs-at-[3.9]">
+                      <img
+                        src="https://assets.lummi.ai/assets/QmPcmA7YkToEnpQRc4E1bts8CKBoKHdA422gwZ3LZR5JWJ?fm=jpg&w=1100"
+                        alt=""
+                      />
+                    </div>
+
+                    <div class="photo gs-to-[opacity:1] gs-duration-0.01 gs-at-[4.01]">
+                      <img
+                        src="https://assets.lummi.ai/assets/QmNbPCTeJzkvuGxrHMuSGkonecoy2prUei7d8iL1NyngEf?fm=jpg&w=1100"
+                        alt=""
+                      />
+                    </div>
+
+                    <div class="photo gs-to-[opacity:1] gs-duration-0.01 gs-at-[4.14]">
+                      <img
+                        src="https://assets.lummi.ai/assets/QmbT3naf6RqyYPse4HQQW7dRr5TsskbNP84VTynvzA3Jud?fm=jpg&w=1100"
+                        alt=""
+                      />
+                    </div>
+                  </div>
+
+                  <!-- ==========================================
+                       11. VIDEO REVEAL
+                       Revela o container do vídeo e expande o recorte
+                       por meio da propriedade customizada --burst.
+                  ========================================== -->
+                  <div class="video gs-to-[opacity:1] gs-duration-0.01 gs-at-[4.24]">
+                    <div class="video-clip gs-to-[--burst:1] gs-duration-1.3 gs-ease-[0.53,0.02,0,0.99] gs-at-[4.24]">
+                      <video
+                        src="https://assets.mixkit.co/videos/1038/1038-720.mp4"
+                        poster="https://assets.mixkit.co/videos/1038/1038-thumb-720-0.jpg"
+                        autoplay
+                        muted
+                        loop
+                        playsinline
+                      ></video>
+                    </div>
+                  </div>
+
+                  <!-- ==========================================
+                       12. SPLIT TYPOGRAPHY
+                       SHOCK / PROOF: palavras se deslocam em direções
+                       opostas; os spans internos possuem animações próprias.
+                  ========================================== -->
+                  <div class="word word-left gs-to-[xPercent:400,yPercent:500] gs-duration-1.3 gs-ease-[0.53,0.02,0,0.99] gs-at-[4.34]">
+                    <span class="gs-to-[yPercent:-100] gs-duration-0.6 gs-at-[0.75]">SHOCK</span>
+                  </div>
+
+                  <div class="word word-right gs-to-[xPercent:-400,yPercent:-500] gs-duration-1.3 gs-ease-[0.53,0.02,0,0.99] gs-at-[4.34]">
+                    <span class="gs-to-[yPercent:100] gs-duration-0.6 gs-at-[0.75]">PROOF</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ==========================================
+             13. SHADE OVERLAY
+             Camada de sombra que escala verticalmente.
+        ========================================== -->
+        <div class="shade gs-to-[scaleY:1] gs-duration-1 gs-ease-[0.53,0.02,0,0.99] gs-at-[4.34]"></div>
+
+        <!-- ==========================================
+             14. BOTTOM HEADLINE
+             Título principal dividido em linhas e máscaras.
+             Cada palavra entra lateralmente na timeline.
+        ========================================== -->
+        <div class="headline">
+          <div class="row">
+            <span class="mask create">
+              <span class="big from-left grey gs-to-[x:0] gs-duration-1.3 gs-ease-[0.53,0.02,0,0.99] gs-at-[4.34]">Create</span>
+            </span>
+          </div>
+
+          <div class="row">
+            <span class="mask desire">
+              <span class="big from-right grey gs-to-[x:0] gs-duration-1.3 gs-ease-[0.53,0.02,0,0.99] gs-at-[4.34]">Desire</span>
+            </span>
+
+            <span class="mask through">
+              <span class="big from-left gs-to-[x:0] gs-duration-1.3 gs-ease-[0.53,0.02,0,0.99] gs-at-[4.34]">through</span>
+            </span>
+          </div>
+
+          <div class="row">
+            <span class="mask disruption">
+              <span class="big from-right gs-to-[x:0] gs-duration-1.3 gs-ease-[0.53,0.02,0,0.99] gs-at-[4.34]">Disruption</span>
+            </span>
+          </div>
+        </div>
+      </div>
+      <!-- END: BOTTOM LAYER -->
+
+      <!-- ==========================================
+           15. TOP LAYER
+           Camada superior que complementa a composição e sobrepõe
+           elementos da camada inferior.
+      ========================================== -->
+      <div class="layer top">
+
+        <!-- ==========================================
+             16. TOP HEADLINE
+             Duplicação do título para criar a composição entre camadas.
+        ========================================== -->
+        <div class="headline">
+          <div class="row">
+            <span class="mask create">
+              <span class="big from-left grey gs-to-[x:0] gs-duration-1.3 gs-ease-[0.53,0.02,0,0.99] gs-at-[4.34]">Create</span>
+            </span>
+          </div>
+
+          <div class="row">
+            <span class="mask desire">
+              <span class="big from-right grey gs-to-[x:0] gs-duration-1.3 gs-ease-[0.53,0.02,0,0.99] gs-at-[4.34]">Desire</span>
+            </span>
+
+            <span class="mask through">
+              <span class="big from-left gs-to-[x:0] gs-duration-1.3 gs-ease-[0.53,0.02,0,0.99] gs-at-[4.34]">through</span>
+            </span>
+          </div>
+
+          <div class="row">
+            <span class="mask disruption">
+              <span class="big from-right gs-to-[x:0] gs-duration-1.3 gs-ease-[0.53,0.02,0,0.99] gs-at-[4.34]">Disruption</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- ==========================================
+             17. TOP VIDEO LAYER
+             Vídeo duplicado na camada superior; acompanha a animação
+             de expansão definida pela variável --burst.
+        ========================================== -->
+        <div class="top-video gs-to-[--burst:1] gs-duration-1.3 gs-ease-[0.53,0.02,0,0.99] gs-at-[4.24]">
+          <video
+            src="https://assets.mixkit.co/videos/1038/1038-720.mp4"
+            poster="https://assets.mixkit.co/videos/1038/1038-thumb-720-0.jpg"
+            autoplay
+            muted
+            loop
+            playsinline
+          ></video>
+        </div>
+      </div>
+      <!-- END: TOP LAYER -->
+    </header>
+  </body>
 </html>
